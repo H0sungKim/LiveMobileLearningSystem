@@ -1,6 +1,8 @@
 # CollaborativeComputingLab
 
-**A Prototype of Live Mobile Learning System (using RTMP)**
+https://doi.org/10.1007/978-3-032-37966-5_15
+
+**A Prototype of Live Mobile Learning System**
 
 The project was developed as part of research activities at the **Collaborative Computing Lab (CCL), Hongik University**.
 
